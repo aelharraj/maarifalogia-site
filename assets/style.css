@@ -184,3 +184,5 @@ td:first-child { white-space: nowrap; font-weight: 700; color: var(--navy); }
   .site-nav a { margin-inline-start: 0; margin-inline-end: 14px; }
   td:first-child { white-space: normal; }
 }
+
+.note.spaced { margin-top: 20px; }

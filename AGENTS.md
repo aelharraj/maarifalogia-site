@@ -1,14 +1,7 @@
 # AGENTS.md
 
-Instructions for any AI agent (Codex, Claude or others) working in this repo. Read `README.md` and follow `CLAUDE.md`.
+Instructions for any AI agent (Codex, Claude or others) working in this repo.
 
-## Session context sync (2026-12-19)
-
-Work on this repo may continue from a different Claude account or another agent, and chat history
-does not carry over. So:
-
-1. **Start of every session:** `git pull`, then read the website notes in the private channel repo `aelharraj/maarifalogia` (`STATUS.md`, `TASKS.md`, `DECISIONS.md`).
-2. **While working and before ending a session:** record what changed, what was decided and the
-   next step in the website notes in the private channel repo `aelharraj/maarifalogia` (`STATUS.md`, `TASKS.md`, `DECISIONS.md`), then commit and push.
-3. This repo is public: keep session notes in the private repo named above, never here, and never
-   put secrets anywhere.
+Follow [CLAUDE.md](CLAUDE.md). It holds the session rule for this public repo: `git pull` here at the
+start of every session, read and write status, decisions and lessons only in the private ops repo it
+names (never here), and run that repo's security scan before each push.

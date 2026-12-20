@@ -27,7 +27,7 @@ The channel's rules, tasks and decisions live in the private repo `aelharraj/maa
 - Every historical fact comes from a source listed on the page. Say clearly where historians disagree.
 - Titles use the name people search for (e.g. «معركة وادي المخازن 1578»).
 - Videos are embedded from YouTube (`youtube-nocookie.com`), never hosted here.
-- No secrets, emails or big media files in this repo. It is public.
+- No secrets, emails, account names, IDs, verification codes, private links or big media files in this repo: it is public and every file is served on the site. Notes and status go to the private ops repo, never here.
 - Visitor stats: Cloudflare Web Analytics (cookieless, no consent banner; added 2026-12-20, Abdel asked for a visitor dashboard). Every page ends with the beacon `<script>` (copy it from `index.html`) and its CSP allows `script-src https://static.cloudflareinsights.com` and `connect-src https://cloudflareinsights.com`. That is the only script on the site.
 
 ## Preview locally

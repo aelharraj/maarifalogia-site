@@ -1,26 +1,33 @@
 # maarifalogia.com
 
 The website of the YouTube channel **Maarifalogia | مَعْرِفَة لُوجِيَا** (Moroccan history told in Moroccan Darija).
-Plain static HTML and CSS, no build step, served by GitHub Pages at https://maarifalogia.com.
+Plain static HTML and CSS (generated, see below), served by GitHub Pages at https://maarifalogia.com.
 
 The channel's rules, tasks and decisions live in the private repo `aelharraj/maarifalogia`. Read its `RULES.md` before writing a page. This repo holds only what the public sees.
+
+## Languages
+- Arabic script Darija at the root (`/`, `/videos/<slug>/`), the channel's own language.
+- French `/fr/`, English `/en/`, Spanish `/es/`: the same pages, translated for readers around the world.
+- Every page has `lang`/`dir`, `hreflang` alternates (x-default = Arabic), a language switcher, and an entry with its alternates in `sitemap.xml`.
 
 ## Layout
 | Path | What it is |
 |---|---|
-| `index.html` | Home page: video cards, "who we are" |
-| `videos/<slug>/index.html` | One page per long video |
-| `assets/style.css` | All styles (brand colors from the channel's brand kit) |
+| `index.html`, `fr/`, `en/`, `es/` | Home page per language: latest video, timeline index, video cards, Shorts, about |
+| `videos/<slug>/index.html` (+ `/<lang>/videos/<slug>/`) | One page per long video: 5-line summary, video, chapters, key dates, where sources disagree, Shorts, sources, more stories |
+| `assets/style.css` | All styles (brand colors from the channel's brand kit). Bump `?v=N` (CSS_VERSION in build.py) on every change |
 | `CNAME` | `maarifalogia.com` (GitHub Pages custom domain) |
-| `sitemap.xml`, `robots.txt` | For Google. Add every new page to `sitemap.xml`. |
-| `404.html` | Page for broken links |
+| `sitemap.xml`, `robots.txt` | For search engines |
+| `404.html` | Page for broken links (all 4 languages) |
+
+## The pages are generated
+Do not edit the HTML by hand. Text and video data live in `site-src/` in the private ops repo (`ui.py` = interface text, `videos.py` = every story in 4 languages, `build.py`, `style.css`).
+Change those, then run `python3 build.py <this clone> --lastmod=YYYY-MM-DD`, check the diff, run the security scan, and open a PR.
 
 ## Adding a page for a new video
-1. Copy `videos/ibn-battuta/` to `videos/<new-slug>/` (Latin letters, hyphens).
-2. Keep the same 5 parts, in this order: **5-line summary → video → key dates table → where sources disagree → sources**. Add the Shorts list if there are Shorts.
-3. Update `<title>`, `description`, `canonical`, `og:*` and the `VideoObject` JSON-LD (YouTube id, upload date, duration).
-4. Add a card on `index.html` and a line in `sitemap.xml`.
-5. Put the page link in the video's YouTube description as «المراجع كاملين: https://maarifalogia.com/videos/<slug>/».
+1. Add the video to `videos.py` (YouTube id, date, duration, era, chapters, summary, key dates, disagreements, public Shorts, sources) in all 4 languages. Facts only from the video's checked fact file and its YouTube description.
+2. Build, check, open a PR; Abdel's yes before merging (merging = live at once).
+3. Put the page link in the video's YouTube description as «المراجع كاملين: https://maarifalogia.com/videos/<slug>/» (needs Abdel's yes).
 
 ## Rules for the text (from the channel's RULES.md)
 - Moroccan Darija in Arabic script, the simplest and most common words.

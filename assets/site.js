@@ -9,6 +9,18 @@
   var root = document.documentElement;
   var preview = root.hasAttribute("data-preview");
   var ID = /^[A-Za-z0-9_-]{11}$/;
+  var LANGS = ["ar", "fr", "en", "es"];
+  var PAGE_LANG = LANGS.indexOf(root.lang) >= 0 ? root.lang : "ar";
+  var KEY = "maarifalogia-lang";
+
+  function store(v) { try { localStorage.setItem(KEY, v); } catch (e) { /* private mode: fine */ } }
+  function stored() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+
+  /* Remember a language the visitor picks in the switcher. */
+  document.addEventListener("click", function (ev) {
+    var a = ev.target.closest(".langs a, .foot-langs a");
+    if (a && LANGS.indexOf(a.getAttribute("hreflang")) >= 0) store(a.getAttribute("hreflang"));
+  }, true);
 
   function frame(id, title, start, short) {
     if (preview) {
@@ -18,7 +30,11 @@
       return d;
     }
     var f = document.createElement("iframe");
-    var q = "?autoplay=1&rel=0&playsinline=1&modestbranding=1" + (start ? "&start=" + start : "");
+    /* hl = page language: YouTube then prefers that audio track (Shorts with EN/FR audio)
+       and that interface language. Long videos on non-Arabic pages open with captions on. */
+    var lang = PAGE_LANG;
+    var q = "?autoplay=1&rel=0&playsinline=1&hl=" + lang + (start ? "&start=" + start : "") +
+            (!short && lang !== "ar" ? "&cc_load_policy=1&cc_lang_pref=" + lang : "");
     f.src = "https://www.youtube-nocookie.com/embed/" + id + q;
     f.title = title || "YouTube";
     f.setAttribute("allow", "autoplay; encrypted-media; picture-in-picture; fullscreen");

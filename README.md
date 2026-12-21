@@ -6,7 +6,8 @@ Plain static HTML and CSS (generated, see below), served by GitHub Pages at http
 The channel's rules, tasks and decisions live in the private repo `aelharraj/maarifalogia`. Read its `RULES.md` before writing a page. This repo holds only what the public sees.
 
 ## Languages
-- Arabic script Darija at the root (`/`, `/videos/<slug>/`), the channel's own language.
+- Arabic script Darija at the root (`/`, `/videos/<slug>/`), the channel's own language. It lists every video and Short.
+- Shorts are shown only in the languages they exist in: all of them on Arabic pages, only those with an English or French audio track on `/en/` and `/fr/`, none on `/es/` yet. The player opens in the page's language (`hl=`).
 - French `/fr/`, English `/en/`, Spanish `/es/`: the same pages, translated for readers around the world.
 - Every page has `lang`/`dir`, `hreflang` alternates (x-default = Arabic), a language switcher, and an entry with its alternates in `sitemap.xml`.
 
@@ -17,6 +18,7 @@ The channel's rules, tasks and decisions live in the private repo `aelharraj/maa
 | `videos/<slug>/index.html` (+ `/<lang>/videos/<slug>/`) | One page per long video: 5-line summary, video, chapters, key dates, where sources disagree, Shorts, sources, more stories |
 | `assets/style.css` | All styles (dark navy and gold, from the channel's brand kit). Bump `?v=N` (ASSET_VERSION in build.py) on every change |
 | `assets/site.js` | Plays YouTube inside the site (in place, or in a centred pop-up for cards and Shorts; chapters jump the main player). Without it, links open YouTube |
+| `assets/lang.js` | Arabic home page only: on a visitor's first visit, opens /fr/, /en/ or /es/ from the time zone of their device (Arab countries Arabic; France, French-speaking and African countries French; Spanish-speaking countries Spanish; elsewhere English). Never for robots, never after the visitor picks a language |
 | `assets/fonts/` | Self-hosted fonts (Reem Kufi, Noto Naskh Arabic, Fraunces, Inter; SIL Open Font License, see FONTS-LICENSE.txt) |
 | `CNAME` | `maarifalogia.com` (GitHub Pages custom domain) |
 | `sitemap.xml`, `robots.txt` | For search engines |

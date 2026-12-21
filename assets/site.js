@@ -1,0 +1,88 @@
+/* Maarifalogia: play YouTube videos inside the site.
+   - [data-mode="inline"]: the thumbnail turns into the player, in place.
+   - [data-mode="modal"]: the video opens in a centred pop-up player (<dialog id="player">).
+   - [data-seek="N"] (chapters): the main player on the page starts at N seconds.
+   Every link still points to YouTube, so without this script the site keeps working.
+   No innerHTML: elements are built with createElement / textContent only. */
+(function () {
+  "use strict";
+  var root = document.documentElement;
+  var preview = root.hasAttribute("data-preview");
+  var ID = /^[A-Za-z0-9_-]{11}$/;
+
+  function frame(id, title, start, short) {
+    if (preview) {
+      var d = document.createElement("div");
+      d.className = "pv-player" + (short ? " is-short" : "");
+      d.textContent = root.getAttribute("data-pvmsg") || "";
+      return d;
+    }
+    var f = document.createElement("iframe");
+    var q = "?autoplay=1&rel=0&playsinline=1&modestbranding=1" + (start ? "&start=" + start : "");
+    f.src = "https://www.youtube-nocookie.com/embed/" + id + q;
+    f.title = title || "YouTube";
+    f.setAttribute("allow", "autoplay; encrypted-media; picture-in-picture; fullscreen");
+    f.setAttribute("allowfullscreen", "");
+    f.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
+    f.setAttribute("sandbox", "allow-scripts allow-same-origin allow-presentation allow-popups allow-popups-to-escape-sandbox");
+    return f;
+  }
+
+  function playInline(box, start) {
+    var id = box.getAttribute("data-yt");
+    if (!ID.test(id || "")) return false;
+    box.replaceChildren(frame(id, box.getAttribute("data-title"), start, false));
+    box.classList.add("playing");
+    return true;
+  }
+
+  var dlg = document.getElementById("player");
+  var lastFocus = null;
+
+  function openModal(id, title, short, href) {
+    if (!dlg || typeof dlg.showModal !== "function") return false;
+    var box = dlg.querySelector(".dlg-frame");
+    dlg.classList.toggle("is-short", !!short);
+    dlg.querySelector(".dlg-title").textContent = title || "";
+    var yt = dlg.querySelector(".dlg-yt");
+    if (yt && href) yt.setAttribute("href", href);
+    box.replaceChildren(frame(id, title, 0, short));
+    lastFocus = document.activeElement;
+    dlg.showModal();
+    return true;
+  }
+
+  if (dlg) {
+    dlg.addEventListener("close", function () {
+      dlg.querySelector(".dlg-frame").replaceChildren();   /* stops the video */
+      if (lastFocus && lastFocus.focus) lastFocus.focus();
+    });
+    dlg.querySelector(".dlg-x").addEventListener("click", function () { dlg.close(); });
+    dlg.addEventListener("click", function (ev) { if (ev.target === dlg) dlg.close(); });
+  }
+
+  document.addEventListener("click", function (ev) {
+    if (ev.defaultPrevented || ev.button !== 0 || ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.altKey) return;
+    var seek = ev.target.closest("[data-seek]");
+    if (seek) {
+      var main = document.getElementById("main-player");
+      var s = parseInt(seek.getAttribute("data-seek"), 10) || 0;
+      if (main && playInline(main, s)) {
+        ev.preventDefault();
+        main.scrollIntoView({ behavior: "smooth", block: "center" });
+      }
+      return;
+    }
+    var a = ev.target.closest("[data-yt][data-mode]");
+    if (!a) return;
+    var id = a.getAttribute("data-yt");
+    if (!ID.test(id || "")) return;
+    var ok;
+    if (a.getAttribute("data-mode") === "inline") {
+      ok = playInline(a.closest(".lite"), 0);
+    } else {
+      ok = openModal(id, a.getAttribute("data-title"), a.hasAttribute("data-short"), a.getAttribute("href"));
+    }
+    if (ok) ev.preventDefault();
+  });
+})();

@@ -15,7 +15,8 @@ The channel's rules, tasks and decisions live in the private repo `aelharraj/maa
 | Path | What it is |
 |---|---|
 | `index.html`, `fr/`, `en/`, `es/` | Home page per language: latest video, timeline index, video cards, Shorts, about |
-| `videos/<slug>/index.html` (+ `/<lang>/videos/<slug>/`) | One page per long video: 5-line summary, video, chapters, key dates, where sources disagree, Shorts, sources, more stories |
+| `videos/<slug>/index.html` (+ `/<lang>/videos/<slug>/`) | One page per long video: topic links, video, chapters, 5-line summary, the full story text section by section (each part jumps the player to that minute), key dates, where sources disagree, Shorts, sources, more stories |
+| `topics/` and `topics/<slug>/` (+ `/<lang>/topics/...`) | Topic pages: eras, people, places and themes. Each lists its stories and Shorts, with a short intro that only repeats facts already on those story pages |
 | `assets/style.css` | All styles (dark navy and gold, from the channel's brand kit). Bump `?v=N` (ASSET_VERSION in build.py) on every change |
 | `assets/site.js` | Plays YouTube inside the site (in place, or in a centred pop-up for cards and Shorts; chapters jump the main player). Without it, links open YouTube |
 | `assets/lang.js` | Arabic home page only: on a visitor's first visit, opens /fr/, /en/ or /es/ from the time zone of their device (Arab countries Arabic; France, French-speaking and African countries French; Spanish-speaking countries Spanish; elsewhere English). Never for robots, never after the visitor picks a language |
@@ -25,11 +26,12 @@ The channel's rules, tasks and decisions live in the private repo `aelharraj/maa
 | `404.html` | Page for broken links (all 4 languages) |
 
 ## The pages are generated
-Do not edit the HTML by hand. Text and video data live in `site-src/` in the private ops repo (`ui.py` = interface text, `videos.py` = every story in 4 languages, `build.py`, `style.css`).
+Do not edit the HTML by hand. Text and video data live in `site-src/` in the private ops repo (`ui.py` = interface text, `videos.py` = every story in 4 languages, `stories/<slug>.json` = the full story text in 4 languages, `topics.py` = topic pages, `build.py`, `style.css`).
 Change those, then run `python3 build.py <this clone> --lastmod=YYYY-MM-DD`, check the diff, run the security scan, and open a PR.
 
 ## Adding a page for a new video
 1. Add the video to `videos.py` (YouTube id, date, duration, era, chapters, summary, key dates, disagreements, public Shorts, sources) in all 4 languages. Facts only from the video's checked fact file and its YouTube description.
+   Add `stories/<slug>.json` (the approved script as text, in sections with their start time, in 4 languages) and add the slug to the matching topics in `topics.py`.
 2. Build, check, open a PR; Abdel's yes before merging (merging = live at once).
 3. Put the page link in the video's YouTube description as «المراجع كاملين: https://maarifalogia.com/videos/<slug>/» (needs Abdel's yes).
 

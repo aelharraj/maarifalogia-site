@@ -20,6 +20,9 @@ The channel's rules, tasks and decisions live in the private repo `aelharraj/maa
 | `assets/style.css` | All styles (dark navy and gold, from the channel's brand kit). Bump `?v=N` (ASSET_VERSION in build.py) on every change |
 | `assets/site.js` | Plays YouTube inside the site (in place, or in a centred pop-up for cards and Shorts; chapters jump the main player). Without it, links open YouTube |
 | `assets/lang.js` | Arabic home page only: on a visitor's first visit, opens /fr/, /en/ or /es/ from the time zone of their device (Arab countries Arabic; France, French-speaking and African countries French; Spanish-speaking countries Spanish; elsewhere English). Never for robots, never after the visitor picks a language |
+| `map/`, `glossary/`, `how-we-check/`, `search/` (+ `/<lang>/...`) | Map of the places in the stories, glossary of historical words, how we check the facts, and site search (the search page is `noindex`) |
+| `assets/search.js` | Search page only: searches an index that is inside the page itself (nothing is fetched), builds results with textContent |
+| `assets/map-region.svg`, `assets/map-wide.svg` | Map outlines from Natural Earth (public domain, via the world-atlas package, ISC). Pins are drawn on top by the page |
 | `assets/fonts/` | Self-hosted fonts (Reem Kufi, Noto Naskh Arabic, Fraunces, Inter; SIL Open Font License, see FONTS-LICENSE.txt) |
 | `CNAME` | `maarifalogia.com` (GitHub Pages custom domain) |
 | `sitemap.xml`, `robots.txt` | For search engines |
@@ -41,7 +44,7 @@ Change those, then run `python3 build.py <this clone> --lastmod=YYYY-MM-DD`, che
 - Titles use the name people search for (e.g. «معركة وادي المخازن 1578»).
 - Videos are embedded from YouTube (`youtube-nocookie.com`), never hosted here.
 - No secrets, emails, account names, IDs, verification codes, private links or big media files in this repo: it is public and every file is served on the site. Notes and status go to the private ops repo, never here.
-- Scripts: only our own `assets/site.js` (no innerHTML) and the Cloudflare beacon; the CSP allows `script-src 'self' https://static.cloudflareinsights.com` and `font-src 'self'`.
+- Scripts: only our own `assets/site.js`, `assets/lang.js` and `assets/search.js` (no innerHTML) and the Cloudflare beacon; the CSP allows `script-src 'self' https://static.cloudflareinsights.com` and `font-src 'self'`.
 - Visitor stats: Cloudflare Web Analytics (cookieless, no consent banner; added 2026-12-20, Abdel asked for a visitor dashboard). Every page ends with the beacon `<script>` (copy it from `index.html`) and its CSP allows `script-src https://static.cloudflareinsights.com` and `connect-src https://cloudflareinsights.com`. Apart from our own `assets/site.js`, it is the only script on the site.
 
 ## Preview locally

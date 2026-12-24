@@ -27,7 +27,7 @@ The channel's rules, tasks and decisions live in the private repo `aelharraj/maa
 | `CNAME` | `maarifalogia.com` (GitHub Pages custom domain) |
 | `sitemap.xml`, `robots.txt` | For search engines. `lastmod` changes only for pages whose text, links or structured data changed; story pages also list their video |
 | `favicon.ico`, `assets/icon-192.png`, `assets/apple-touch-icon.png`, `assets/logo-512.png` | The channel's logo (browser tab, search results, structured data) |
-| `.github/workflows/indexnow.yml` | After each deploy, sends the changed pages to IndexNow (Bing and others). Push a build as ONE commit: it compares the sitemap with the commit before |
+| `.github/workflows/indexnow.yml` | After each deploy, sends the changed pages to IndexNow (Bing and others). It compares the sitemap with the one of its last successful run |
 | `404.html` | Page for broken links (all 4 languages) |
 
 ## The pages are generated

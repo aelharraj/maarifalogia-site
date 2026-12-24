@@ -33,7 +33,7 @@
     /* hl = page language: YouTube then prefers that audio track (Shorts with EN/FR audio)
        and that interface language. Long videos on non-Arabic pages open with captions on. */
     var lang = PAGE_LANG;
-    var q = "?autoplay=1&rel=0&playsinline=1&hl=" + lang + (start ? "&start=" + start : "") +
+    var q = "?autoplay=1&rel=0&playsinline=1&enablejsapi=1&origin=" + encodeURIComponent(location.origin) + "&hl=" + lang + (start ? "&start=" + start : "") +
             (!short && lang !== "ar" ? "&cc_load_policy=1&cc_lang_pref=" + lang : "");
     f.src = "https://www.youtube-nocookie.com/embed/" + id + q;
     f.title = title || "YouTube";

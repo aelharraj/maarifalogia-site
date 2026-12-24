@@ -1,6 +1,6 @@
 /* Maarifalogia: first visit to the home page "/" -> open the visitor's language.
    Runs early (not deferred) and only on the Arabic home page, so the switch happens before the page shows.
-   Location = the time zone of the visitor's device: no IP lookup, nothing is sent anywhere. */
+   Location = the time zone of the visitor's device: no IP lookup, and the zone is not sent anywhere. */
 (function () {
   "use strict";
   var root = document.documentElement;
@@ -36,6 +36,13 @@
     var want = langFromZone();
     if (!want || want === "ar") { store("auto-ar"); return; }
     store("auto-" + want);
+    /* This page is left at once: tell our own visit counter where the visit came from (site name only), so it isn't lost. */
+    root.setAttribute("data-leaving", "1");
+    try {
+      var m = document.querySelector('meta[name="pulse"]'), q = new URLSearchParams(location.search), a = crypto.getRandomValues(new Uint8Array(10)), id = "";
+      for (var i = 0; i < a.length; i++) id += ("0" + a[i].toString(16)).slice(-2);
+      if (m && !/(?:^|; )pulse_off=1/.test(document.cookie)) navigator.sendBeacon(m.content, JSON.stringify({ t: "l", i: id, u: "/", r: document.referrer ? new URL(document.referrer).origin : "", us: q.get("utm_source") || undefined, um: q.get("utm_medium") || undefined, uc: q.get("utm_campaign") || undefined, l: navigator.language, w: screen.width, h: screen.height }));
+    } catch (e) { /* counting never blocks the page */ }
     location.replace("/" + want + "/" + location.hash);
   }
   autoLanguage();

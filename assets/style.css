@@ -124,7 +124,7 @@ html:not([lang="ar"]) h2 { line-height: 1.15; }
 .lang-note { margin: 22px 0 0; padding: 12px 18px; border: 1px dashed var(--line); border-radius: 12px; color: var(--muted); font-size: .92rem; }
 
 /* ---------- Era index */
-.eras { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; padding-top: 26px; }
+.eras { position: relative; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; padding-top: 26px; }
 .eras::before { content: ""; position: absolute; top: 8px; inset-inline: 10px; height: 3px; border-radius: 3px; background: linear-gradient(90deg, var(--gold), var(--blue), var(--gold)); }
 .era { position: relative; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 20px 18px; }
 .era-dot { position: absolute; top: -26px; inset-inline-start: 22px; width: 18px; height: 18px; border-radius: 50%; background: var(--night); border: 3px solid var(--gold); }

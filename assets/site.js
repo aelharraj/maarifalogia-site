@@ -15,13 +15,19 @@
   var KEY = "maarifalogia-lang";
 
   function store(v) { try { localStorage.setItem(KEY, v); } catch (e) { /* private mode: fine */ } }
-  function stored() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
 
   /* Remember a language the visitor picks in the switcher. */
   document.addEventListener("click", function (ev) {
-    var a = ev.target.closest(".langs a, .foot-langs a");
+    var a = ev.target.closest(".langs a, .foot-langs a, .lang-bar a");
     if (a && LANGS.indexOf(a.getAttribute("hreflang")) >= 0) store(a.getAttribute("hreflang"));
   }, true);
+
+  /* The language bar on "/" (lang.js): closing it means "Arabic is fine", don't ask again. */
+  document.addEventListener("click", function (ev) {
+    if (!ev.target.closest(".lang-bar-x")) return;
+    store("ar");
+    root.removeAttribute("data-suggest");
+  });
 
   function frame(id, title, start, short) {
     if (preview) {

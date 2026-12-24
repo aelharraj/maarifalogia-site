@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://maarifalogia.com/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:58:24+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/"/>
@@ -11,7 +11,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/fr/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:58:24+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/"/>
@@ -20,7 +20,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/en/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:58:24+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/"/>
@@ -29,7 +29,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/es/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:58:24+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/"/>
@@ -38,151 +38,279 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/videos/fatima-al-fihri/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:58:24+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/videos/fatima-al-fihri/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/videos/fatima-al-fihri/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/videos/fatima-al-fihri/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://maarifalogia.com/es/videos/fatima-al-fihri/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://maarifalogia.com/videos/fatima-al-fihri/"/>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/mIln_0wjhbA/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>فاطمة الفهرية والقرويين: واش بصح سيدة بنات أقدم جامعة فالعالم؟</video:title>
+      <video:description>شكون هي فاطمة الفهرية؟ القصة ديال جامع القرويين ففاس بالدارجة، واش بصح هي اللي بناتو، والسر اللي لقاوه تحت الجبس. التواريخ والمراجع كاملين.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/mIln_0wjhbA</video:player_loc>
+      <video:duration>322</video:duration>
+      <video:publication_date>2026-12-18T00:24:48+00:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://maarifalogia.com/fr/videos/fatima-al-fihri/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:58:24+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/videos/fatima-al-fihri/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/videos/fatima-al-fihri/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/videos/fatima-al-fihri/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://maarifalogia.com/es/videos/fatima-al-fihri/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://maarifalogia.com/videos/fatima-al-fihri/"/>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/mIln_0wjhbA/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Fatima al-Fihri et al-Qarawiyyin : une femme a-t-elle vraiment fondé la plus ancienne université du monde ?</video:title>
+      <video:description>Qui était Fatima al-Fihri ? L&#x27;histoire de la mosquée al-Qarawiyyin (Al Quaraouiyine) de Fès, ce que disent les sources, et l&#x27;inscription trouvée sous le plâtre. Dates clés et sources.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/mIln_0wjhbA</video:player_loc>
+      <video:duration>322</video:duration>
+      <video:publication_date>2026-12-18T00:24:48+00:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://maarifalogia.com/en/videos/fatima-al-fihri/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:58:24+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/videos/fatima-al-fihri/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/videos/fatima-al-fihri/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/videos/fatima-al-fihri/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://maarifalogia.com/es/videos/fatima-al-fihri/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://maarifalogia.com/videos/fatima-al-fihri/"/>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/mIln_0wjhbA/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Fatima al-Fihri and al-Qarawiyyin: did a woman really found the world&#x27;s oldest university?</video:title>
+      <video:description>Who was Fatima al-Fihri? The story of the al-Qarawiyyin mosque in Fez, what the sources say, and the inscription found under the plaster. Key dates and sources.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/mIln_0wjhbA</video:player_loc>
+      <video:duration>322</video:duration>
+      <video:publication_date>2026-12-18T00:24:48+00:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://maarifalogia.com/es/videos/fatima-al-fihri/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:58:24+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/videos/fatima-al-fihri/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/videos/fatima-al-fihri/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/videos/fatima-al-fihri/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://maarifalogia.com/es/videos/fatima-al-fihri/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://maarifalogia.com/videos/fatima-al-fihri/"/>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/mIln_0wjhbA/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Fátima al-Fihri y al-Qarawiyyin: ¿fundó de verdad una mujer la universidad más antigua del mundo?</video:title>
+      <video:description>¿Quién fue Fátima al-Fihri? La historia de la mezquita de al-Qarawiyyin en Fez, lo que dicen las fuentes y la inscripción hallada bajo el yeso. Fechas clave y fuentes.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/mIln_0wjhbA</video:player_loc>
+      <video:duration>322</video:duration>
+      <video:publication_date>2026-12-18T00:24:48+00:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://maarifalogia.com/videos/ibn-battuta/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:58:24+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/videos/ibn-battuta/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/videos/ibn-battuta/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/videos/ibn-battuta/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://maarifalogia.com/es/videos/ibn-battuta/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://maarifalogia.com/videos/ibn-battuta/"/>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/ZdqzR_SMLdE/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>ابن بطوطة: الشاب اللي خرج من طنجة ودار العالم 24 عام</video:title>
+      <video:description>شكون هو ابن بطوطة؟ القصة ديالو بالدارجة: خرج من طنجة عام 1325 باش يحج ورجع من بعد 24 عام. التواريخ المهمة، الفيديو، والمراجع كاملين.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/ZdqzR_SMLdE</video:player_loc>
+      <video:duration>574</video:duration>
+      <video:publication_date>2026-12-14T15:13:26+00:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://maarifalogia.com/fr/videos/ibn-battuta/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:58:24+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/videos/ibn-battuta/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/videos/ibn-battuta/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/videos/ibn-battuta/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://maarifalogia.com/es/videos/ibn-battuta/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://maarifalogia.com/videos/ibn-battuta/"/>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/ZdqzR_SMLdE/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Ibn Battuta : le jeune homme parti de Tanger qui a parcouru le monde pendant 24 ans</video:title>
+      <video:description>Qui était Ibn Battuta ? Parti de Tanger en 1325 pour le pèlerinage, il ne revient qu&#x27;après 24 ans de voyage. Son histoire, les dates clés, la vidéo et toutes les sources.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/ZdqzR_SMLdE</video:player_loc>
+      <video:duration>574</video:duration>
+      <video:publication_date>2026-12-14T15:13:26+00:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://maarifalogia.com/en/videos/ibn-battuta/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:58:24+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/videos/ibn-battuta/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/videos/ibn-battuta/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/videos/ibn-battuta/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://maarifalogia.com/es/videos/ibn-battuta/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://maarifalogia.com/videos/ibn-battuta/"/>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/ZdqzR_SMLdE/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Ibn Battuta: the young man who left Tangier and travelled the world for 24 years</video:title>
+      <video:description>Who was Ibn Battuta? He left Tangier in 1325 for the pilgrimage and came back 24 years later. His story, the key dates, the video and every source.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/ZdqzR_SMLdE</video:player_loc>
+      <video:duration>574</video:duration>
+      <video:publication_date>2026-12-14T15:13:26+00:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://maarifalogia.com/es/videos/ibn-battuta/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:58:24+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/videos/ibn-battuta/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/videos/ibn-battuta/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/videos/ibn-battuta/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://maarifalogia.com/es/videos/ibn-battuta/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://maarifalogia.com/videos/ibn-battuta/"/>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/ZdqzR_SMLdE/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Ibn Battuta: el joven que salió de Tánger y recorrió el mundo durante 24 años</video:title>
+      <video:description>¿Quién fue Ibn Battuta? Salió de Tánger en 1325 para peregrinar a La Meca y volvió 24 años después. Su historia, las fechas clave, el vídeo y todas las fuentes.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/ZdqzR_SMLdE</video:player_loc>
+      <video:duration>574</video:duration>
+      <video:publication_date>2026-12-14T15:13:26+00:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://maarifalogia.com/videos/wadi-al-makhazin/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:58:24+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/videos/wadi-al-makhazin/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/videos/wadi-al-makhazin/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/videos/wadi-al-makhazin/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://maarifalogia.com/es/videos/wadi-al-makhazin/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://maarifalogia.com/videos/wadi-al-makhazin/"/>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/AVfU4TdKS1A/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>معركة وادي المخازن: 3 ملوك ماتو فنهار واحد</video:title>
+      <video:description>4 غشت 1578، قرب القصر الكبير: ثلاثة ديال الملوك ماتو فنفس المعركة. القصة ديال معركة وادي المخازن بالدارجة، التواريخ المهمة، والمراجع كاملين.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/AVfU4TdKS1A</video:player_loc>
+      <video:duration>580</video:duration>
+      <video:publication_date>2026-12-19T22:19:11+00:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://maarifalogia.com/fr/videos/wadi-al-makhazin/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:58:24+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/videos/wadi-al-makhazin/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/videos/wadi-al-makhazin/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/videos/wadi-al-makhazin/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://maarifalogia.com/es/videos/wadi-al-makhazin/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://maarifalogia.com/videos/wadi-al-makhazin/"/>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/AVfU4TdKS1A/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>La bataille de l&#x27;oued al-Makhazin : trois rois morts en un seul jour</video:title>
+      <video:description>4 août 1578, près de Ksar el-Kébir : trois rois meurent dans la même bataille. L&#x27;histoire de la bataille de l&#x27;oued al-Makhazin (Alcácer-Quibir), les dates clés et toutes les sources.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/AVfU4TdKS1A</video:player_loc>
+      <video:duration>580</video:duration>
+      <video:publication_date>2026-12-19T22:19:11+00:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://maarifalogia.com/en/videos/wadi-al-makhazin/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:58:24+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/videos/wadi-al-makhazin/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/videos/wadi-al-makhazin/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/videos/wadi-al-makhazin/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://maarifalogia.com/es/videos/wadi-al-makhazin/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://maarifalogia.com/videos/wadi-al-makhazin/"/>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/AVfU4TdKS1A/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>The Battle of Wadi al-Makhazin: three kings dead in a single day</video:title>
+      <video:description>August 4, 1578, near Ksar el-Kebir: three kings die in the same battle. The story of the Battle of Wadi al-Makhazin (Alcácer Quibir), the key dates and every source.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/AVfU4TdKS1A</video:player_loc>
+      <video:duration>580</video:duration>
+      <video:publication_date>2026-12-19T22:19:11+00:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://maarifalogia.com/es/videos/wadi-al-makhazin/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:58:24+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/videos/wadi-al-makhazin/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/videos/wadi-al-makhazin/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/videos/wadi-al-makhazin/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://maarifalogia.com/es/videos/wadi-al-makhazin/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://maarifalogia.com/videos/wadi-al-makhazin/"/>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/AVfU4TdKS1A/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>La batalla de Wadi al-Majazin: tres reyes muertos en un solo día</video:title>
+      <video:description>4 de agosto de 1578, cerca de Alcazarquivir: tres reyes mueren en la misma batalla. La historia de la batalla de Wadi al-Majazin, las fechas clave y todas las fuentes.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/AVfU4TdKS1A</video:player_loc>
+      <video:duration>580</video:duration>
+      <video:publication_date>2026-12-19T22:19:11+00:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://maarifalogia.com/videos/mansur-timbuktu/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:58:24+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/videos/mansur-timbuktu/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/videos/mansur-timbuktu/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/videos/mansur-timbuktu/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://maarifalogia.com/es/videos/mansur-timbuktu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://maarifalogia.com/videos/mansur-timbuktu/"/>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/WeiRe0lzxrk/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>المنصور وتمبكتو 1591: جيش مغربي قطع الصحرا على الذهب</video:title>
+      <video:description>1591، قرب نهر النيجر: جيش مغربي صغير قطع الصحراء الكبرى ووقف قدام إمبراطورية سنغاي. القصة ديال أحمد المنصور الذهبي، جودر باشا، معركة تونديبي وأحمد بابا التنبكتي، بالتواريخ والمراجع.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/WeiRe0lzxrk</video:player_loc>
+      <video:duration>518</video:duration>
+      <video:publication_date>2026-12-21T18:00:00+00:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://maarifalogia.com/fr/videos/mansur-timbuktu/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:58:24+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/videos/mansur-timbuktu/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/videos/mansur-timbuktu/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/videos/mansur-timbuktu/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://maarifalogia.com/es/videos/mansur-timbuktu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://maarifalogia.com/videos/mansur-timbuktu/"/>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/WeiRe0lzxrk/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Al-Mansur et Tombouctou, 1591 : une armée marocaine traverse le Sahara pour l&#x27;or</video:title>
+      <video:description>1591, au bord du Niger : une petite armée marocaine, venue de Marrakech à travers le Sahara, face à l&#x27;empire songhaï. Ahmad al-Mansur, Judar Pacha, la bataille de Tondibi et Ahmed Baba, avec les dates et les sources.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/WeiRe0lzxrk</video:player_loc>
+      <video:duration>518</video:duration>
+      <video:publication_date>2026-12-21T18:00:00+00:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://maarifalogia.com/en/videos/mansur-timbuktu/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:58:24+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/videos/mansur-timbuktu/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/videos/mansur-timbuktu/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/videos/mansur-timbuktu/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://maarifalogia.com/es/videos/mansur-timbuktu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://maarifalogia.com/videos/mansur-timbuktu/"/>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/WeiRe0lzxrk/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Al-Mansur and Timbuktu, 1591: a Moroccan army crosses the Sahara for gold</video:title>
+      <video:description>1591, by the Niger River: a small Moroccan army that crossed the Sahara from Marrakesh faces the Songhai Empire. Ahmad al-Mansur, Judar Pasha, the Battle of Tondibi and Ahmed Baba, with key dates and sources.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/WeiRe0lzxrk</video:player_loc>
+      <video:duration>518</video:duration>
+      <video:publication_date>2026-12-21T18:00:00+00:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://maarifalogia.com/es/videos/mansur-timbuktu/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:58:24+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/videos/mansur-timbuktu/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/videos/mansur-timbuktu/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/videos/mansur-timbuktu/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://maarifalogia.com/es/videos/mansur-timbuktu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://maarifalogia.com/videos/mansur-timbuktu/"/>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/WeiRe0lzxrk/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Al-Mansur y Tombuctú, 1591: un ejército marroquí cruza el Sáhara en busca de oro</video:title>
+      <video:description>1591, junto al río Níger: un pequeño ejército marroquí que cruzó el Sáhara desde Marrakech frente al imperio songhai. Ahmad al-Mansur, Yuder Pachá, la batalla de Tondibi y Ahmed Baba, con fechas y fuentes.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/WeiRe0lzxrk</video:player_loc>
+      <video:duration>518</video:duration>
+      <video:publication_date>2026-12-21T18:00:00+00:00</video:publication_date>
+    </video:video>
   </url>
   <url>
     <loc>https://maarifalogia.com/topics/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:58:24+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/topics/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/topics/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/topics/"/>
@@ -191,7 +319,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/fr/topics/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:58:24+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/topics/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/topics/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/topics/"/>
@@ -200,7 +328,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/en/topics/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:58:24+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/topics/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/topics/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/topics/"/>
@@ -209,7 +337,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/es/topics/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:58:24+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/topics/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/topics/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/topics/"/>
@@ -218,7 +346,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/topics/idrisids/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:59:30+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/topics/idrisids/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/topics/idrisids/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/topics/idrisids/"/>
@@ -227,7 +355,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/fr/topics/idrisids/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:59:30+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/topics/idrisids/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/topics/idrisids/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/topics/idrisids/"/>
@@ -236,7 +364,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/en/topics/idrisids/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:59:30+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/topics/idrisids/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/topics/idrisids/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/topics/idrisids/"/>
@@ -245,7 +373,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/es/topics/idrisids/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:59:30+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/topics/idrisids/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/topics/idrisids/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/topics/idrisids/"/>
@@ -254,7 +382,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/topics/marinids/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:59:30+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/topics/marinids/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/topics/marinids/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/topics/marinids/"/>
@@ -263,7 +391,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/fr/topics/marinids/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:59:30+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/topics/marinids/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/topics/marinids/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/topics/marinids/"/>
@@ -272,7 +400,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/en/topics/marinids/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:59:30+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/topics/marinids/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/topics/marinids/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/topics/marinids/"/>
@@ -281,7 +409,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/es/topics/marinids/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:59:30+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/topics/marinids/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/topics/marinids/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/topics/marinids/"/>
@@ -290,7 +418,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/topics/saadians/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:59:30+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/topics/saadians/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/topics/saadians/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/topics/saadians/"/>
@@ -299,7 +427,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/fr/topics/saadians/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:59:30+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/topics/saadians/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/topics/saadians/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/topics/saadians/"/>
@@ -308,7 +436,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/en/topics/saadians/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:59:30+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/topics/saadians/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/topics/saadians/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/topics/saadians/"/>
@@ -317,7 +445,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/es/topics/saadians/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:59:30+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/topics/saadians/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/topics/saadians/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/topics/saadians/"/>
@@ -326,7 +454,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/topics/ahmad-al-mansur/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:59:30+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/topics/ahmad-al-mansur/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/topics/ahmad-al-mansur/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/topics/ahmad-al-mansur/"/>
@@ -335,7 +463,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/fr/topics/ahmad-al-mansur/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:59:30+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/topics/ahmad-al-mansur/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/topics/ahmad-al-mansur/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/topics/ahmad-al-mansur/"/>
@@ -344,7 +472,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/en/topics/ahmad-al-mansur/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:59:30+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/topics/ahmad-al-mansur/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/topics/ahmad-al-mansur/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/topics/ahmad-al-mansur/"/>
@@ -353,7 +481,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/es/topics/ahmad-al-mansur/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:59:30+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/topics/ahmad-al-mansur/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/topics/ahmad-al-mansur/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/topics/ahmad-al-mansur/"/>
@@ -362,7 +490,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/topics/fez/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:59:30+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/topics/fez/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/topics/fez/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/topics/fez/"/>
@@ -371,7 +499,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/fr/topics/fez/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:59:30+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/topics/fez/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/topics/fez/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/topics/fez/"/>
@@ -380,7 +508,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/en/topics/fez/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:59:30+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/topics/fez/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/topics/fez/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/topics/fez/"/>
@@ -389,7 +517,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/es/topics/fez/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:59:30+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/topics/fez/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/topics/fez/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/topics/fez/"/>
@@ -398,7 +526,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/topics/timbuktu/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:59:30+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/topics/timbuktu/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/topics/timbuktu/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/topics/timbuktu/"/>
@@ -407,7 +535,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/fr/topics/timbuktu/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:59:30+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/topics/timbuktu/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/topics/timbuktu/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/topics/timbuktu/"/>
@@ -416,7 +544,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/en/topics/timbuktu/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:59:30+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/topics/timbuktu/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/topics/timbuktu/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/topics/timbuktu/"/>
@@ -425,7 +553,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/es/topics/timbuktu/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:59:30+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/topics/timbuktu/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/topics/timbuktu/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/topics/timbuktu/"/>
@@ -434,7 +562,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/topics/sahara/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:59:30+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/topics/sahara/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/topics/sahara/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/topics/sahara/"/>
@@ -443,7 +571,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/fr/topics/sahara/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:59:30+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/topics/sahara/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/topics/sahara/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/topics/sahara/"/>
@@ -452,7 +580,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/en/topics/sahara/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:59:30+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/topics/sahara/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/topics/sahara/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/topics/sahara/"/>
@@ -461,7 +589,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/es/topics/sahara/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:59:30+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/topics/sahara/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/topics/sahara/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/topics/sahara/"/>
@@ -470,7 +598,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/topics/battles/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:59:30+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/topics/battles/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/topics/battles/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/topics/battles/"/>
@@ -479,7 +607,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/fr/topics/battles/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:59:30+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/topics/battles/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/topics/battles/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/topics/battles/"/>
@@ -488,7 +616,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/en/topics/battles/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:59:30+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/topics/battles/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/topics/battles/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/topics/battles/"/>
@@ -497,7 +625,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/es/topics/battles/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:59:30+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/topics/battles/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/topics/battles/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/topics/battles/"/>
@@ -506,7 +634,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/topics/scholars-and-books/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:59:30+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/topics/scholars-and-books/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/topics/scholars-and-books/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/topics/scholars-and-books/"/>
@@ -515,7 +643,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/fr/topics/scholars-and-books/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:59:30+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/topics/scholars-and-books/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/topics/scholars-and-books/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/topics/scholars-and-books/"/>
@@ -524,7 +652,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/en/topics/scholars-and-books/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:59:30+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/topics/scholars-and-books/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/topics/scholars-and-books/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/topics/scholars-and-books/"/>
@@ -533,7 +661,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/es/topics/scholars-and-books/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:59:30+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/topics/scholars-and-books/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/topics/scholars-and-books/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/topics/scholars-and-books/"/>
@@ -542,7 +670,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/map/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:58:24+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/map/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/map/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/map/"/>
@@ -551,7 +679,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/fr/map/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:58:24+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/map/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/map/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/map/"/>
@@ -560,7 +688,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/en/map/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:58:24+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/map/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/map/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/map/"/>
@@ -569,7 +697,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/es/map/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:58:24+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/map/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/map/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/map/"/>
@@ -578,7 +706,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/glossary/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:58:24+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/glossary/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/glossary/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/glossary/"/>
@@ -587,7 +715,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/fr/glossary/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:58:24+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/glossary/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/glossary/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/glossary/"/>
@@ -596,7 +724,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/en/glossary/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:58:24+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/glossary/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/glossary/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/glossary/"/>
@@ -605,7 +733,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/es/glossary/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T09:58:24+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/glossary/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/glossary/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/glossary/"/>
@@ -614,7 +742,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/how-we-check/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-22T00:36:48+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/how-we-check/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/how-we-check/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/how-we-check/"/>
@@ -623,7 +751,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/fr/how-we-check/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-22T00:36:48+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/how-we-check/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/how-we-check/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/how-we-check/"/>
@@ -632,7 +760,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/en/how-we-check/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-22T00:36:48+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/how-we-check/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/how-we-check/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/how-we-check/"/>
@@ -641,7 +769,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/es/how-we-check/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-22T00:36:48+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/how-we-check/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/how-we-check/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/how-we-check/"/>
@@ -650,7 +778,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/privacy/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T02:06:16+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/privacy/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/privacy/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/privacy/"/>
@@ -659,7 +787,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/fr/privacy/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T02:06:16+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/privacy/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/privacy/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/privacy/"/>
@@ -668,7 +796,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/en/privacy/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T02:06:16+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/privacy/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/privacy/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/privacy/"/>
@@ -677,7 +805,7 @@
   </url>
   <url>
     <loc>https://maarifalogia.com/es/privacy/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-24T02:06:16+00:00</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://maarifalogia.com/privacy/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://maarifalogia.com/fr/privacy/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://maarifalogia.com/en/privacy/"/>

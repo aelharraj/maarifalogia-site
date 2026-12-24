@@ -2,6 +2,7 @@
    - [data-mode="inline"]: the thumbnail turns into the player, in place.
    - [data-mode="modal"]: the video opens in a centred pop-up player (<dialog id="player">).
    - [data-seek="N"] (chapters): the main player on the page starts at N seconds.
+   - ?t=N in the page address (Google's key moments, shared links): the same, when the page opens.
    Every link still points to YouTube, so without this script the site keeps working.
    No innerHTML: elements are built with createElement / textContent only. */
 (function () {
@@ -101,4 +102,8 @@
     }
     if (ok) ev.preventDefault();
   });
+
+  var at = /[?&]t=(\d{1,5})(?:&|$)/.exec(location.search);
+  var first = at && document.getElementById("main-player");
+  if (first && playInline(first, parseInt(at[1], 10))) first.scrollIntoView({ block: "center" });
 })();

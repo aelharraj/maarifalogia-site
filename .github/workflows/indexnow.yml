@@ -1,0 +1,33 @@
+# Tells Bing and the other IndexNow search engines which pages changed, after each deploy.
+# "Changed" = the pages whose <lastmod> in sitemap.xml is different from the previous commit.
+# The key is public by design: it is the name and content of the .txt file at the site root.
+name: IndexNow
+on:
+  workflow_run:
+    workflows: ["pages build and deployment"]
+    types: [completed]
+permissions: {}
+jobs:
+  ping:
+    if: github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Send changed pages
+        run: |
+          git clone --quiet --depth 2 https://github.com/aelharraj/maarifalogia-site.git site
+          cd site
+          git show HEAD:sitemap.xml > /tmp/new.xml
+          git show HEAD~1:sitemap.xml > /tmp/old.xml || echo > /tmp/old.xml
+          python3 - <<'PY'
+          import json, re, urllib.request
+          KEY, HOST = "ca9d822c777a14cb77937b9533ff7384", "maarifalogia.com"
+          read = lambda p: dict(re.findall(r"<loc>(.*?)</loc>\s*<lastmod>(.*?)</lastmod>", open(p, encoding="utf-8").read()))
+          new, old = read("/tmp/new.xml"), read("/tmp/old.xml")
+          urls = [u for u in new if new[u] != old.get(u)] + [u for u in old if u not in new]
+          print(len(urls), "changed pages", *urls, sep="\n")
+          if urls:
+              body = json.dumps({"host": HOST, "key": KEY, "keyLocation": f"https://{HOST}/{KEY}.txt", "urlList": urls}).encode()
+              req = urllib.request.Request("https://api.indexnow.org/indexnow", body, {"Content-Type": "application/json; charset=utf-8"})
+              print("IndexNow answered", urllib.request.urlopen(req, timeout=60).status)
+          PY

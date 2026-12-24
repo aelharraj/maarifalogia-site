@@ -16,21 +16,23 @@ The channel's rules, tasks and decisions live in the private repo `aelharraj/maa
 |---|---|
 | `index.html`, `fr/`, `en/`, `es/` | Home page per language: latest video, timeline index, video cards, Shorts, about |
 | `videos/<slug>/index.html` (+ `/<lang>/videos/<slug>/`) | One page per long video: topic links, video, chapters, 5-line summary, the full story text section by section (each part jumps the player to that minute), key dates, where sources disagree, Shorts, sources, more stories |
-| `topics/` and `topics/<slug>/` (+ `/<lang>/topics/...`) | Topic pages: eras, people, places and themes. Each lists its stories and Shorts, with a short intro that only repeats facts already on those story pages |
+| `topics/` and `topics/<slug>/` (+ `/<lang>/topics/...`) | Topic pages: eras, people, places and themes. Each has a short intro, key dates, links to the story parts, where the sources disagree and glossary words, all pulled from the story pages, then its stories and Shorts |
 | `assets/style.css` | All styles (dark navy and gold, from the channel's brand kit). Bump `?v=N` (ASSET_VERSION in build.py) on every change |
-| `assets/site.js` | Plays YouTube inside the site (in place, or in a centred pop-up for cards and Shorts; chapters jump the main player). Without it, links open YouTube |
+| `assets/site.js` | Plays YouTube inside the site (in place, or in a centred pop-up for cards and Shorts; chapters jump the main player; `?t=N` in a story address starts it at N seconds). Without it, links open YouTube |
 | `assets/lang.js` | Arabic home page only: on a visitor's first visit, opens /fr/, /en/ or /es/ from the time zone of their device (Arab countries Arabic; France, French-speaking and African countries French; Spanish-speaking countries Spanish; elsewhere English). Never for robots, never after the visitor picks a language |
 | `map/`, `glossary/`, `how-we-check/`, `search/` (+ `/<lang>/...`) | Map of the places in the stories, glossary of historical words, how we check the facts, and site search (the search page is `noindex`) |
 | `assets/search.js` | Search page only: searches an index that is inside the page itself (nothing is fetched), builds results with textContent |
 | `assets/map-region.svg`, `assets/map-wide.svg` | Map outlines from Natural Earth (public domain, via the world-atlas package, ISC). Pins are drawn on top by the page |
 | `assets/fonts/` | Self-hosted fonts (Reem Kufi, Noto Naskh Arabic, Fraunces, Inter; SIL Open Font License, see FONTS-LICENSE.txt) |
 | `CNAME` | `maarifalogia.com` (GitHub Pages custom domain) |
-| `sitemap.xml`, `robots.txt` | For search engines |
+| `sitemap.xml`, `robots.txt` | For search engines. `lastmod` changes only for pages whose text, links or structured data changed; story pages also list their video |
+| `favicon.ico`, `assets/icon-192.png`, `assets/apple-touch-icon.png`, `assets/logo-512.png` | The channel's logo (browser tab, search results, structured data) |
+| `.github/workflows/indexnow.yml` | After each deploy, sends the changed pages to IndexNow (Bing and others). Push a build as ONE commit: it compares the sitemap with the commit before |
 | `404.html` | Page for broken links (all 4 languages) |
 
 ## The pages are generated
 Do not edit the HTML by hand. Text and video data live in `site-src/` in the private ops repo (`ui.py` = interface text, `videos.py` = every story in 4 languages, `stories/<slug>.json` = the full story text in 4 languages, `topics.py` = topic pages, `build.py`, `style.css`).
-Change those, then run `python3 build.py <this clone> --lastmod=YYYY-MM-DD`, check the diff, run the security scan, and open a PR.
+Change those, then run `python3 build.py <this clone>` and `python3 check_site.py <this clone>` (must print OK), check the diff, run the security scan, and open a PR.
 
 ## Adding a page for a new video
 1. Add the video to `videos.py` (YouTube id, date, duration, era, chapters, summary, key dates, disagreements, public Shorts, sources) in all 4 languages. Facts only from the video's checked fact file and its YouTube description.

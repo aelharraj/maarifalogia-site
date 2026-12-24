@@ -27,28 +27,49 @@
   <meta property="og:locale:alternate" content="es_ES">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#0b1320">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://i.ytimg.com">
   <link rel="preload" href="/assets/fonts/fraunces-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/style.css?v=8">
-  <script defer src="/assets/site.js?v=8"></script>
+  <link rel="stylesheet" href="/assets/style.css?v=9">
+  <script defer src="/assets/site.js?v=9"></script>
   <script type="application/ld+json">
-[
-  {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "Maarifalogia | معرفالوجيا",
-    "url": "https://maarifalogia.com/en/",
-    "inLanguage": "en"
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Maarifalogia | معرفالوجيا",
-    "url": "https://maarifalogia.com/",
-    "sameAs": [
-      "https://www.youtube.com/@Maarifalogia"
-    ]
-  }
-]
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://maarifalogia.com/#website",
+      "name": "Maarifalogia",
+      "alternateName": [
+        "معرفالوجيا",
+        "maarifalogia.com"
+      ],
+      "url": "https://maarifalogia.com/",
+      "inLanguage": [
+        "ar",
+        "fr",
+        "en",
+        "es"
+      ],
+      "publisher": {
+        "@id": "https://maarifalogia.com/#org"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://maarifalogia.com/#org",
+      "name": "Maarifalogia",
+      "alternateName": "معرفالوجيا",
+      "url": "https://maarifalogia.com/",
+      "logo": "https://maarifalogia.com/assets/logo-512.png",
+      "sameAs": [
+        "https://www.youtube.com/@Maarifalogia"
+      ]
+    }
+  ]
+}
   </script>
 </head>
 <body class="home">
@@ -86,7 +107,7 @@
       </div>
       <div class="hero-player">
         <span class="label">Latest video</span>
-        <div class="lite" id="hero-video" data-yt="WeiRe0lzxrk" data-title="Al-Mansur and Timbuktu, 1591: a Moroccan army crosses the Sahara for gold"><a class="lite-btn" href="https://www.youtube.com/watch?v=WeiRe0lzxrk" rel="noopener noreferrer" data-yt="WeiRe0lzxrk" data-mode="inline" data-title="Al-Mansur and Timbuktu, 1591: a Moroccan army crosses the Sahara for gold" aria-label="Play: Al-Mansur and Timbuktu, 1591: a Moroccan army crosses the Sahara for gold"><img src="https://i.ytimg.com/vi/WeiRe0lzxrk/maxresdefault.jpg" alt="Al-Mansur and Timbuktu, 1591: a Moroccan army crosses the Sahara for gold" loading="lazy" width="1280" height="720"><span class="lite-cta"><span class="play-ic" aria-hidden="true"></span><span>Watch here</span></span><span class="dur">8:38</span></a></div>
+        <div class="lite" id="hero-video" data-yt="WeiRe0lzxrk" data-title="Al-Mansur and Timbuktu, 1591: a Moroccan army crosses the Sahara for gold"><a class="lite-btn" href="https://www.youtube.com/watch?v=WeiRe0lzxrk" rel="noopener noreferrer" data-yt="WeiRe0lzxrk" data-mode="inline" data-title="Al-Mansur and Timbuktu, 1591: a Moroccan army crosses the Sahara for gold" aria-label="Play: Al-Mansur and Timbuktu, 1591: a Moroccan army crosses the Sahara for gold"><img src="https://i.ytimg.com/vi/WeiRe0lzxrk/maxresdefault.jpg" alt="Al-Mansur and Timbuktu, 1591: a Moroccan army crosses the Sahara for gold" fetchpriority="high" width="1280" height="720"><span class="lite-cta"><span class="play-ic" aria-hidden="true"></span><span>Watch here</span></span><span class="dur">8:38</span></a></div>
         <a class="hero-ptitle" href="/en/videos/mansur-timbuktu/">Al-Mansur and Timbuktu, 1591: a Moroccan army crosses the Sahara for gold</a>
         <span class="hero-meta">Saadians · 16th century · December 21, 2026</span>
       </div>
@@ -191,7 +212,7 @@
     </div>
     <div class="dlg-frame"></div>
   </dialog>
-<script defer src="/assets/pulse.js?v=8"></script>
+<script defer src="/assets/pulse.js?v=9"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "d8d7d28cec574293a9274e7927d6ff59"}'></script>
 </body>
 </html>

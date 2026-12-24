@@ -362,3 +362,13 @@ html:not([lang="ar"]) .story-head h1 { line-height: 1.12; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
 }
+
+/* ---------- Topic pages: facts pulled from the stories */
+.from { font-size: .85rem; color: var(--muted); white-space: nowrap; }
+.from a { color: var(--muted); }
+.from a:hover { color: var(--gold-2); }
+.parts { list-style: none; margin: 0; padding: 0; }
+.parts li { padding: 10px 0; border-bottom: 1px solid var(--line-soft); display: flex; flex-wrap: wrap; gap: 2px 14px; justify-content: space-between; align-items: baseline; }
+.topic .chips { margin-bottom: 18px; }
+.topic .narrow h2:not(:first-child) { margin-top: 44px; }
+.when .from { font-weight: 400; }

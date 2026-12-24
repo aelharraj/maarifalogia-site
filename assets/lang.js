@@ -32,7 +32,7 @@
   function autoLanguage() {
     if (preview || stored()) return;
     if (location.pathname !== "/" ) return;
-    if (/bot|crawl|spider|slurp|lighthouse|headless/i.test(navigator.userAgent) || navigator.webdriver) return;
+    if (/bot|crawl|spider|slurp|lighthouse|headless|google-inspectiontool|googleother|bingpreview/i.test(navigator.userAgent) || navigator.webdriver) return;
     var want = langFromZone();
     if (!want || want === "ar") { store("auto-ar"); return; }
     store("auto-" + want);
